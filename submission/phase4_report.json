@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-hve2jwueoq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/clouds-lab-511413-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-3fbdac",
+    "chat_replies": 3,
+    "instance": "80a6904b",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " cage, thou tendue oath, hut so concest on.\n\nSICINIUS:\nGood it percy being moved",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "52236f35",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
